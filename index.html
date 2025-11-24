@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Suit — Batu Gunting Kertas (Stylish)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Suit</h1>
+      <p class="subtitle">Batu · Gunting · Kertas — Mainkan melawan komputer</p>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score player">
+        <div class="label">Player</div>
+        <div id="playerScore" class="value">0</div>
+      </div>
+
+      <div class="vs">
+        <div class="target">
+          <label for="targetSelect">First to</label>
+          <select id="targetSelect">
+            <option value="1">1</option>
+            <option value="3" selected>3</option>
+            <option value="5">5</option>
+            <option value="10">10</option>
+          </select>
+        </div>
+        <div class="result" id="roundResult">Siap?</div>
+      </div>
+
+      <div class="score comp">
+        <div class="label">Computer</div>
+        <div id="computerScore" class="value">0</div>
+      </div>
+    </section>
+
+    <section class="choices">
+      <button class="choice" data-choice="rock" aria-label="Batu">
+        <div class="emoji">✊</div>
+        <div class="name">Batu</div>
+      </button>
+
+      <button class="choice" data-choice="scissors" aria-label="Gunting">
+        <div class="emoji">✌️</div>
+        <div class="name">Gunting</div>
+      </button>
+
+      <button class="choice" data-choice="paper" aria-label="Kertas">
+        <div class="emoji">✋</div>
+        <div class="name">Kertas</div>
+      </button>
+    </section>
+
+    <section class="controls">
+      <button id="resetBtn" class="muted">Reset Skor</button>
+      <button id="nextRoundBtn" class="primary">Main Lagi</button>
+    </section>
+
+    <section class="history">
+      <h3>Riwayat (5 terakhir)</h3>
+      <ul id="historyList"></ul>
+    </section>
+
+    <footer class="footer">
+      <small>Desain stylish • Disimpan di browser</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
